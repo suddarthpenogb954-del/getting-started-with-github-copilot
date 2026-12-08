@@ -142,3 +142,38 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+/* Participants list on activity cards */
+.participants-list {
+  list-style: none;
+  margin: 5px 0 8px 0;
+}
+
+.participants-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  background-color: #eef2ff;
+  border-radius: 4px;
+}
+
+.no-participants {
+  color: #888;
+  font-style: italic;
+}
+
+.unregister-btn {
+  background-color: transparent;
+  color: #c62828;
+  border: none;
+  padding: 2px 8px;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.unregister-btn:hover {
+  background-color: #ffebee;
+}
